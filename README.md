@@ -1,2 +1,2 @@
-# DiscordInstaller
-a 32-Bit Discord Installer batch script
+# Discord for 32-Bit
+Discord x86 is the 32-bit edition of Discord, designed to run smooth on older Windows machines that can’t handle the 64-bit version. Even on legacy systems, it keeps up with the times, bringing the latest updates, features, and fixes so you can stay connected with your servers, friends, and communities without missing a beat. Whether it’s text, voice, or video, Discord x86 keeps you in the game while rocking that lightweight, retro-friendly build — proving that even the older tech can still run with the best.
